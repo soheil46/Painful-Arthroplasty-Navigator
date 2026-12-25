@@ -943,7 +943,7 @@ function panHasNegation(text, phrase) {
   const index = text.indexOf(phrase);
   if (index < 0) return false;
 
-  const before = text.slice(Math.max(0, index - 35), index);  const before = text.slice(Math.max(0, index - 35), index);
+  const before = text.slice(Math.max(0, index - 35), index);  
 
   return /no\s*$|not\s*$|without\s*$|negative for\s*$|absent\s*$|رد\s*$|عدم\s*$|فاقد\s*$|مشاهده نشد\s*$/.test(before);
 }
