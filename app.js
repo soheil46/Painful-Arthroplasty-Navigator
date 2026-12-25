@@ -447,7 +447,7 @@ function panCollectStructuredData() {
             ? "exam"
             : "imaging")
         : "unknown"
-    };    };
+    };    
 
     output[item.type === "imaging" ? "imaging" : "exam"].push(item);
   });
